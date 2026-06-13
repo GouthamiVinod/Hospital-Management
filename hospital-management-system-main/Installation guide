@@ -1,0 +1,108 @@
+---
+
+## ⚙️ Installation & Setup Guide
+
+Follow these steps to run the project on your local system:
+
+---
+
+### 🔧 Prerequisites
+
+Make sure you have installed:
+
+* Java JDK (8 or above)
+* Apache Tomcat (9 or above)
+* MySQL Server
+* Maven (if using Maven project)
+* IDE (Eclipse / IntelliJ)
+
+---
+
+### 📥 Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/your-username/hospital-management.git
+cd hospital-management
+```
+
+---
+
+### 🗄️ Step 2: Setup Database
+
+1. Open MySQL
+2. Create database:
+
+```sql
+CREATE DATABASE hospitaldb;
+USE hospitaldb;
+```
+
+3. Import SQL file:
+   Use hospitaldb;
+   SOURCE database/hospitaldb.sql;
+
+3. Update DBConnection.java credentials
+---
+
+### 🔗 Step 3: Configure Database Connection
+
+Open:
+
+```text
+util/DBConnection.java
+```
+
+Update:
+
+```java
+String url = "jdbc:mysql://localhost:3306/hospital";
+String user = "root";
+String password = "your_password";
+```
+
+---
+
+### 📦 Step 4: Import Project
+
+* Open Eclipse / IntelliJ
+* Import as **Maven Project**
+* Wait for dependencies to load
+
+---
+
+### 🚀 Step 5: Run Project
+
+* Deploy project on **Apache Tomcat**
+* Start server
+* Open browser:
+
+```text
+http://localhost:8080/hospital-management
+```
+
+---
+
+### 🔐 Step 6: Create Admin (Manual)
+
+Run in MySQL:
+
+```sql
+INSERT INTO users(name, email, password, role)
+VALUES ('Admin', 'admin@gmail.com', 'admin123', 'admin');
+```
+
+---
+
+## ✅ You're Ready!
+
+Now you can:
+
+```text
+✔ Login as Admin
+✔ Add Doctors
+✔ Register Patients
+✔ Book Appointments
+✔ Manage Hospital Workflow
+```
+
+---
